@@ -1,0 +1,142 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #150e10;
+}
+
+header {
+  background-color: #272739;
+  padding: 10px 0px;
+}
+
+h1 {
+  text-align: center;
+  padding: 10px;
+}
+
+button {
+  background-color: #393849;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  padding: 5px;
+  color: #77888c;
+}
+
+#imagens {
+  background-image: url(/imagens/ImagemNoite.png);
+  width: 300px;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: block;
+  margin: 0 auto;
+}
+
+div {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+a:hover {
+  background-color: rgb(104, 97, 97);
+}
+
+main {
+  background-color: #272739;
+  text-align: center;
+  width: 50%;
+  margin: auto;
+  margin-top: 45px;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+h1,
+h2 {
+  text-align: center;
+  color: #77888c;
+}
+
+ul > li {
+  display: inline-block;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+i {
+  display: flex;
+}
+
+/*Light Mode*/
+
+.light#corpo {
+  background-color: #cc5803;
+  animation: dark-to-light-background 0.3s ease-in-out;
+}
+
+.light main {
+  background-color: #e2711d;
+}
+
+.light h1 {
+  color: #ffc971;
+}
+
+.light span {
+  color: #cc5803;
+}
+
+.light h2 {
+  color: #ffc971;
+}
+
+.light button {
+  background-color: #ffb627;
+}
+
+.light i {
+  color: #cc5803;
+}
+
+.light input {
+  color: #ffc971;
+  transition-duration: 0.5;
+}
+
+.light header {
+  background-color: #e2711d;
+}
+
+.light #imagens{
+  background-image: url('/imagens/ImagemDia.png');
+}
+
+@keyframes dark-to-light-background {
+  0% {
+    background-color: #ffc971;
+  }
+  100% {
+    background-color: #cc5803;
+  }
+}
+
+@keyframes light-to-dark-background {
+  0% {
+    background-color: #cc5803;
+  }
+  100% {
+    background-color: #ffc971;
+  }
+}
